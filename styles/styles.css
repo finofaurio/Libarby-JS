@@ -6,12 +6,17 @@
 /* header */
 
 .lb-navbar{
+    min-height: 4.5rem;
     a, p{
         color: #e8e5dd !important;
         font-size: 1.2rem;
         &:hover{
             color: #fe8e1e !important;
         }
+    }
+    img{
+        height: 30px;    
+        margin-left: 2rem;
     }
 }
 
@@ -29,12 +34,28 @@
 }
 
 .lb-search-bar{
+    position: relative;
+    width: 42rem;
+    max-width: calc(100vw - 5rem); /* dont touch */
     input{
-        height: 3.2rem;
-        min-width: 42rem;
+        height: 3.5rem;
+        width: 100%;
         border-radius: 0.75rem !important;
-        border: 3px solid #1118279c !important;
-        border-style: dashed !important;
+        border: 3px solid #111827e3 !important;
+    }
+    button{
+        position: absolute;
+        top: 0.3rem;
+        right: 10px;
+        width: 6rem;
+        height: 2.8rem;
+        border-radius: 0.75rem !important;
+        background-color: #fff !important;
+        border: 1px solid #111827 !important;
+        &:hover{
+            background-color: #fe8e1e !important;
+            color: #fff !important;
+        }
     }
 }
 
@@ -48,6 +69,7 @@
 
 .lb-card{
     border-radius: 0.75rem !important;
+    margin-bottom: 1rem;
 }
 
 /* foot ヾ(•ω•`)o */
@@ -60,7 +82,7 @@
     
     h3{
         color: #e8e5dd !important;
-        font-size: 2.25rem;
+        font-size: 2.1rem;
     }
     a{
     text-decoration: none !important;
