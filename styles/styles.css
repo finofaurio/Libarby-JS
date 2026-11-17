@@ -1,10 +1,114 @@
 *{
     box-sizing: border-box;
+    font-family: 'Urbanist', 'Montserrat', sans-serif;
 }
 
 /* header */
 
+.lb-navbar{
+    a, p{
+        color: #e8e5dd !important;
+        font-size: 1.2rem;
+        &:hover{
+            color: #fe8e1e !important;
+        }
+    }
+}
+
 /* main */
+
+.lb-hero{
+    background-image: url('https://static.wikia.nocookie.net/undertale/images/3/35/Librarby.png/revision/latest?cb=20160529200418&path-prefix=es');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    h1, p{
+        font-family: 'Montserrat', sans-serif !important;
+        font-weight: 700;
+    }
+}
+
+.lb-search-bar{
+    input{
+        height: 3.2rem;
+        min-width: 42rem;
+        border-radius: 0.75rem !important;
+        border: 3px solid #1118279c !important;
+        border-style: dashed !important;
+    }
+}
+
+.lb-m-content{
+    padding-top: 1px;
+}
+
+.lb-sidebar{
+    background-color: #fff;
+}
+
+.lb-card{
+    border-radius: 0.75rem !important;
+}
 
 /* foot ヾ(•ω•`)o */
 
+.lb-footer{    
+    color: #8D9E9B !important;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    
+    h3{
+        color: #e8e5dd !important;
+        font-size: 2.25rem;
+    }
+    a{
+    text-decoration: none !important;
+    color: inherit;
+    transition: 0.3s;   
+    &:hover{
+        color: #F8E3D0 !important;
+    }
+    }
+}
+
+/* Main color scheme (˘≧ ﹏ ≦˘) */
+.lb-bg-main{
+    background-color: #e8e5dd;
+}
+
+.lb-bg-primary{
+    background-color: #fe8e1e;
+}
+
+.lb-bg-secondary{
+    background-color: #416b69;
+}
+
+.lb-bg-third{
+    background-color: #F17F1F;
+}
+
+.lb-bg-fourth{
+    background-color: #8D9E9B;
+}
+
+.lb-bg-fifth{
+    background-color: #B30634;
+}
+
+
+.lb-bg-cool{
+    background: linear-gradient(to bottom, #111827, #030712);
+    color: #e8e5dd;
+}
+
+.lb-bg-dark-default{
+    background-color: #1e1e1e;
+}
+
+.lb-bg-footer{
+    background-color: #0A0F23;
+}
+
+/* applies to all elements or cards */
