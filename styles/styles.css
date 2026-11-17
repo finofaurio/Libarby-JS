@@ -72,6 +72,14 @@
     margin-bottom: 1rem;
 }
 
+.lb-card-scale{
+    article{
+        &:hover{
+        transform: scale(1.2);
+        }
+    }
+}
+
 /* foot ヾ(•ω•`)o */
 
 .lb-footer{    
