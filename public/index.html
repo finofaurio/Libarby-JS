@@ -31,6 +31,28 @@
         </nav>
     </header>
     <main>
+        <!-- modal section -->
+
+        <div class="modal modal-lg fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    af
+                    <!-- the idea is that the content here is created via js depending on the object that was selected -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- hero -->
         <section class="lb-hero text-center p-5 lb-bg-fourth">
             <h1>Welcome to the LIBRARBY</h1>
             <p>Your one-stop shop for all your reading needs!</p>
@@ -74,9 +96,19 @@
         <section class="container-lg">
             <div class="row lb-m-content pt-3 pb-3 justify-content-center gap-4">
             <!-- sidebar -->
-                <aside class="lb-sidebar card lb-card col-md-3">
-                    <article>
-                        a
+                <aside class="lb-sidebar card lb-card col-md-3 p-3">
+                    <h3>somthing i dunno</h3>
+                    <article class="lb-card card p-2">
+                        <h4>Books borrowed</h4>
+                    </article>
+                    <article class="lb-card card p-2">
+                        <h4></h4>
+                    </article>
+                    <article class="lb-card card p-2">
+                        <h4></h4>
+                    </article>
+                    <article class="lb-card card p-2">
+                        <h4></h4>
                     </article>
                 </aside>
                 <div class="col-md-8 card lb-card p-3 ps-4 pe-4 gap-4 overflow-hidden">
@@ -88,7 +120,9 @@
                                 <div class="card-body">
                                     <h4 class="card-title">Ingles II</h4>
                                     <p class="card-text">.</p>
-                                    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                        Launch demo modal
+                                    </button>
                                 </div>
                             </article>
                         </div>
@@ -98,17 +132,21 @@
                                 <div class="card-body">
                                     <h4 class="card-title">Psicologia</h4>
                                     <p class="card-text">.</p>
-                                    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                        Launch demo modal
+                                    </button>
                                 </div>
                             </article>
                         </div>
                         <div class="col-lg-3">
-                            <article class="card lb-card text-center" id="b4">
+                            <article class="card lb-card text-center" id="b3">
                                 <img class="card-img-top lb-card-img" src="img/dump-files/lib3.jpg" alt="">
                                 <div class="card-body">
                                     <h4 class="card-title">Gatos</h4>
                                     <p class="card-text">.</p>
-                                    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                        Launch demo modal
+                                    </button>
                                 </div>
                             </article>
                         </div>
@@ -118,7 +156,9 @@
                                 <div class="card-body">
                                     <h4 class="card-title">Fernanfloo</h4>
                                     <p class="card-text">.</p>
-                                    <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                        Launch demo modal
+                                    </button>
                                 </div>
                             </article>
                         </div>
@@ -159,3 +199,5 @@
 </body>
 </html>
 <script src="scripts/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
