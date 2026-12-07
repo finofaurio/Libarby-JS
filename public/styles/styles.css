@@ -36,6 +36,8 @@
 
 .lb-btn-hero{
     article{
+        cursor: pointer;
+        background-color: #F17F1F;
         border: 2px solid #111827 !important;
         transition: 0.3s;
         &:hover{
@@ -119,6 +121,7 @@
 
 .icons{
     border-radius: 0.75rem !important;
+    background-color: #fff;
     border: 1px solid #111827e3 !important;
     font-size: 1.8rem;
     width: 50px;
