@@ -22,6 +22,35 @@
 
 /* main */
 
+.lb-modal{
+    padding-top: 20px;
+    margin: 0;
+    font-family: 'urbanist', sans-serif;
+    img{
+        max-width: 300px;
+        overflow: hidden !important;
+    }
+    h3{
+        padding-top: 10px;
+        font-weight: 400;
+        font-size: 3rem;
+    }
+    p{
+        font-weight: 300;
+        font-size: 2.2rem;
+    }
+}
+
+.lb-modal-img{
+        max-width: 300px;
+        overflow: hidden !important;
+        aspect-ratio: 3 / 4;
+}
+
+.lb-modal-btn{
+    margin-top: 0;
+}
+
 .lb-hero{
     background-image: url('https://static.wikia.nocookie.net/undertale/images/3/35/Librarby.png/revision/latest?cb=20160529200418&path-prefix=es');
     background-repeat: no-repeat;
@@ -78,6 +107,10 @@
 
 .lb-m-content{
     padding-top: 1px;
+}
+
+#catalog{
+    scroll-margin-top: 5rem !important;
 }
 
 .lb-sidebar{

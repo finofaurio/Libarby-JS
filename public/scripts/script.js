@@ -1,11 +1,11 @@
 console.log("i'm ok????")
 //books
 const library = [
-    {id: 1, tit:"Ingles II", aut:"Kitten", cat:"Self-Learning", stk: 4},
-    {id: 2, tit:"Joyland", aut:"Stephen King", cat:"Horror", stk: 4},
+    {id: 1, tit:"Ingles II", aut:"dude...", cat:"Self-Learning", stk: 4, rev: "Lern stuf from da englich gramar wit text n stuf"},
+    {id: 2, tit:"Joyland", aut:"Stephen King", cat:"Horror", stk: 4, rev: "Look out in the wonderful parks of joyland, where misterious things had happend in the past, and solve a serial killer's mistery."},
     {id: 3, tit:"", aut:"", cat:"", stk: 3},
-    {id: 4, tit:"Repeat After Me", aut:"Fernanfloo", cat:"Comedy", stk: 3},
-    {id: 5, tit:"The Great Gatsby", aut:"F. Scott Fitzgerald", cat:"Fiction", stk: 5}
+    {id: 4, tit:"Repeat After Me", aut:"Fernanfloo", cat:"Comedy", stk: 3, rev: "lololololololololololololo"},
+    {id: 5, tit:"The Great Gatsby", aut:"F. Scott Fitzgerald", cat:"Fiction", stk: 5, rev:"have'nt read it"}
 ];
 
 
@@ -50,6 +50,20 @@ showBooks(library)
 
 //section for modal
 
+function BookDetails(book) {
+    const modalDetail = document.getElementById("BookDetail");
+    modalDetail.innerHTML = "";
+    
+    library.forEach((book) => {
+        const bookDetail = document.createElement("div");
+        bookDetail.className = "row";
+        bookDetail.innerHTML = `
+            
+        `;
+        });
+
+BookDetails(library)
+}
 
 
 //seccion for sidebar
