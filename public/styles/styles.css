@@ -49,7 +49,6 @@
 .lb-search-bar{
     position: relative;
     width: 42rem;
-    background-color: #8d8d8d;
     border-radius: 0.75rem !important;
     border: 3px solid #111827e3 !important;
     max-width: calc(100vw - 5rem); /* dont touch */
@@ -90,6 +89,9 @@
     margin-bottom: 1rem;
     min-width: 180px;
     
+    img{
+        max-width: 180px;
+    }
     h3{
         font-family: 'Montserrat', sans-serif;
         font-weight: 700;
@@ -114,7 +116,7 @@
         transition: 0.3s;
         &:hover{
             translate: 0 10px;
-            transform: scale(1.05);
+            transform: scale(1.04);
         }
     }
 }
@@ -178,8 +180,8 @@
 
 
 .lb-bg-cool{
-    background: linear-gradient(to bottom, #111827, #030712);
-    color: #e8e5dd;
+    background: linear-gradient(to bottom, #416b69, #111827);
+    color: #fff;
 }
 
 .lb-bg-dark-default{

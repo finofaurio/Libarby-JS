@@ -15,14 +15,13 @@
     <header class="sticky-top">
         <nav class="navbar navbar-expand-lg lb-navbar lb-bg-dark-default">
             <div class="container-md">
-                <a class="navbar-brand" href="#"><img src="img/dump-files/librarby2.png" alt=""></a>
+                <a class="navbar-brand" href="#"><img src="img/librarby2.png" alt=""></a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
                     <div class="navbar-nav gap-3">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                        <a class="nav-link" href="#">Catalog</a>
+                        <a class="nav-link" href="#catalog">Catalog</a>
                         <a class="nav-link" href="#">My Collection</a>
                         <a class="nav-link disabled" aria-disabled="true">Disabled</a>
                     </div>
@@ -57,9 +56,9 @@
             <h1>Welcome to the LIBRARBY</h1>
             <p>Your one-stop shop for all your reading needs!</p>
             <div class="d-flex justify-content-center">                
-                <div class="max-w-md lb-search-bar">
+                <div class="max-w-md lb-search-bar lb-bg-cool">
                     <div class="lb-input">
-                        <input class="form-control me-2 position-relative" type="search" placeholder="Search Books Now!!! (i'm begging you)" aria-label="Search"/>                        
+                        <input class="form-control fs-3 me-2 position-relative" type="search" placeholder="Search Books Now!!! (i'm begging you)" aria-label="Search"/>                        
                     </div>
                     <button class="btn" type="submit">Search</button>
                 </div>
@@ -114,19 +113,24 @@
                         <h4></h4>
                     </article>
                 </aside>
-                <div class="col-md-8 card lb-card p-3 ps-4 pe-4 gap-4 overflow-hidden">
+                <div class="col-md-8 card lb-card p-3 ps-4 pe-4 gap-4 overflow-hidden lb-bg-fourth">
                     <h3>Our Books</h3>
-                    <div class="row lb-card-scale" id="catalog">
+                    <div class="d-flex flex-row lb-card-scale overflow-x-scroll" id="catalog">
+                        
+                        <!-- <div class="col-lg-3">
+                            <article class="card lb-card" id="b4">
+                                <img src="img/dump-files/lib4.jpg" class="card-img-top lb-card-img" alt="...">
+                                <div class="card-body">
+                                    <h4 class="card-title">Fernanfloo</h4>
+                                    <p class="card-text">.</p>
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                        Launch demo modal
+                                    </button>
+                                </div>
+                            </article>
+                        </div> -->
                     </div>
                 </div>
-                <!-- <div class="card text-center mb-3" style="width: 18rem;">
-                <div class="card-body">
-                    <h5 class="card-title">Special title treatment</h5>
-                    <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
-                    <a href="#" class="btn btn-primary">Go somewhere</a>
-                </div>
-                </div>
-                *just an example* -->
             </div>
         </section>
     </main>

@@ -2,9 +2,10 @@ console.log("i'm ok????")
 //books
 const library = [
     {id: 1, tit:"Ingles II", aut:"Kitten", cat:"Self-Learning", stk: 4},
-    {id: 2, tit:"", aut:"", cat:"", stk: 4},
+    {id: 2, tit:"Joyland", aut:"Stephen King", cat:"Horror", stk: 4},
     {id: 3, tit:"", aut:"", cat:"", stk: 3},
-    {id: 4, tit:"Repeat After Me", aut:"Fernanfloo", cat:"Comedy", stk: 3}
+    {id: 4, tit:"Repeat After Me", aut:"Fernanfloo", cat:"Comedy", stk: 3},
+    {id: 5, tit:"The Great Gatsby", aut:"F. Scott Fitzgerald", cat:"Fiction", stk: 5}
 ];
 
 
@@ -12,28 +13,29 @@ const library = [
 function showBooks(list){
     const catalog = document.getElementById("catalog");
     catalog.innerHTML = "";
+    
+    //remember to create an if state if it cant find any books saying ("no books yet bro...")
+    if (!list) {
+        catalog.innerHTML = "<h2 class='text-center fs-1'>kernel-Panic lol</h2>";
+        return;
+    }
 
-    if (!list || list.length === 0) {
-        catalog.innerHTML = "<p>No books yet bro...</p>";
+    if (list.length === 0) {
+        catalog.innerHTML = "<h2 class='text-center fs-1'>No books yet bro...</h2>";
         return;
     }
 
     list.forEach((book) => {
         const cardColumn = document.createElement("div");
-        cardColumn.className = "col-lg-3";
+        cardColumn.className = "p-1 ms-0";
 
         cardColumn.innerHTML = `
-            <article class="card lb-card" id="b${book.id}">
-                <img src="img/dump-files/lib${book.id}.jpg"
-                     class="card-img-top lb-card-img"
-                     alt="${book.tit || "Book cover"}">
+            <article class="card lb-card text-center" id="b${book.id}">
+                <img src="img/lib${book.id}.jpg" onerror="this.src='img/no-lib.jpg'" class="card-img-top lb-card-img">
                 <div class="card-body">
-                    <h4 class="card-title">${book.tit || "Untitled"}</h4>
-                    <p class="card-text">${book.aut || "Unknown author"}<br>${book.cat || "Uncategorized"} - Stock: ${book.stk}</p>
-                    <button type="button"
-                            class="btn btn-primary"
-                            data-bs-toggle="modal"
-                            data-bs-target="#exampleModal">
+                    <h5 class="card-title">${book.tit || "Untitled"}</h5>
+                    <p class="card-text">${book.aut || "title-error"}<br>${book.cat || "category-error"}</p>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
                         View book
                     </button>
                 </div>
@@ -43,9 +45,8 @@ function showBooks(list){
         catalog.appendChild(cardColumn);
     });
 }
-
 showBooks(library)
-        //create an if state if it cant find any books saying ("no books yet bro...")
+
 
 //section for modal
 
