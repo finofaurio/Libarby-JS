@@ -35,7 +35,7 @@ function showBooks(list){
                 <div class="card-body">
                     <h5 class="card-title">${book.tit || "Untitled"}</h5>
                     <p class="card-text">${book.aut || "title-error"}<br>${book.cat || "category-error"}</p>
-                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" id="btn${book.id}" onclick="BookDetails(${book.id})">
                         View book
                     </button>
                 </div>
@@ -50,23 +50,37 @@ showBooks(library)
 
 //section for modal
 
-function BookDetails(book) {
-    const modalDetail = document.getElementById("BookDetail");
-    modalDetail.innerHTML = "";
-    
-    library.forEach((book) => {
-        const bookDetail = document.createElement("div");
-        bookDetail.className = "row";
-        bookDetail.innerHTML = `
-            
-        `;
-        });
+function BookDetails(bookId) {
+    const bookDetail = document.getElementById("BookDetail");
+    const book = library.find((book) => book.id === bookId);
 
-BookDetails(library)
+    if (!book) {
+        bookDetail.innerHTML = "<h3 class='text-center'>Book not found</h3>";
+        return;
+    }
+
+    bookDetail.innerHTML = `
+        <div class="row" id="b${book.id}">
+            <div class="col-lg-5">
+                <img class="lg-modal-img lb-card-img" src="img/lib${book.id}.jpg" onerror="this.src='img/no-lib.jpg'" alt="${book.tit || "Untitled"}">
+            </div>
+            <div class="col-lg-7">
+                <h3>${book.tit || "Untitled"}</h3>
+                <p>${book.aut || "Unknown Author"}<br>${book.cat || "Unknown Category"}</p>
+                <div class="book-resume">
+                    ${book.rev || "nothing here, get out"}
+                </div>
+            </div>
+        </div>
+        <div class="gap-2 d-flex justify-content-end align-items-end lb-modal-btn">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+    `;
 }
 
 
-//seccion for sidebar
+//seccion for sidebar y prestamos
 
 
 
