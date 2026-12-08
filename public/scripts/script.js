@@ -48,6 +48,19 @@ function showBooks(list){
 showBooks(library)
 
 
+//seccion for search bar
+
+const searchBook = document.getElementById("search");
+searchBook.addEventListener("input", () => {
+    const text = searchBook.value.toLowerCase().trim();
+    const found = library.filter((book) =>
+        (book.tit || "").toLowerCase().includes(text) ||
+        (book.aut || "").toLowerCase().includes(text)
+    );
+
+    showBooks(found);
+});
+
 //section for modal
 
 function BookDetails(bookId) {
@@ -72,9 +85,9 @@ function BookDetails(bookId) {
                 </div>
             </div>
         </div>
-        <div class="gap-2 d-flex justify-content-end align-items-end lb-modal-btn">
+        <div id="modal-buttons" class="gap-2 d-flex justify-content-end align-items-end lb-modal-btn">
             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-            <button type="button" class="btn btn-primary">Save changes</button>
+            <button type="button" class="btn btn-primary" id="sub-btn">subscribe</button>
         </div>
     `;
 }
@@ -82,6 +95,41 @@ function BookDetails(bookId) {
 
 //seccion for sidebar y prestamos
 
+document.addEventListener('DOMContentLoaded', () => {
+    const bookDetail = document.getElementById('BookDetail');
+    const borrowed = document.getElementById('bookBorrow');
 
+    const noBooks = () => {
+        if (!borrowed.querySelector('[data-book-id]')) {
+            borrowed.innerHTML = "<p class='text-center'>Borrow a book.</p>";
+        }
+    };
+    noBooks();
 
-//seccion for search bar
+    bookDetail.addEventListener('click', (event) => {
+        const subButton = event.target.closest('#sub-btn');
+        if (!subButton) return;
+
+        const bookRow = subButton.closest('#modal-buttons')?.previousElementSibling;
+        const bookId = Number(bookRow?.id.slice(1));
+        const book = library.find((item) => item.id === bookId);
+        if (!book) return;
+
+        const existingCard = borrowed.querySelector(`[data-book-id="${bookId}"]`);
+        if (existingCard) {
+            existingCard.remove();
+        } else {
+            borrowed.querySelector('p.text-center')?.remove();
+            borrowed.insertAdjacentHTML('beforeend', `
+                <div data-book-id="${bookId}">
+                    <div class="lb-borrow text-center lb-card">
+                        <h3 class="lb-borrow-title">${book.tit || 'Untitled'}</h3>
+                    </div>
+                </div>
+            `);
+        }
+
+        subButton.textContent = existingCard ? 'Subscribe' : 'Unsubscribe';
+        noBooks();
+    });
+})
