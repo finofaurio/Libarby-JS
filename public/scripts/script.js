@@ -1,5 +1,6 @@
 console.log("i'm ok????")
 //books
+// reminder, create classes bruh
 const library = [
     {id: 1, tit:"Ingles II", aut:"dude...", cat:"Self-Learning", stk: 4, rev: "Lern stuf from da englich gramar wit text n stuf"},
     {id: 2, tit:"Joyland", aut:"Stephen King", cat:"Horror", stk: 4, rev: "Look out in the wonderful parks of joyland, where misterious things had happend in the past, and solve a serial killer's mistery."},
@@ -35,7 +36,7 @@ function showBooks(list){
                 <div class="card-body">
                     <h5 class="card-title">${book.tit || "Untitled"}</h5>
                     <p class="card-text">${book.aut || "title-error"}<br>${book.cat || "category-error"}</p>
-                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" id="btn${book.id}" onclick="BookDetails(${book.id})">
+                    <button type="button" class="btn btn-primary stretched-link" data-bs-toggle="modal" data-bs-target="#exampleModal" id="btn${book.id}" onclick="BookDetails(${book.id})">
                         View book
                     </button>
                 </div>
