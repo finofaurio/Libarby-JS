@@ -1,12 +1,55 @@
 console.log("i'm ok????")
 //books
 // reminder, create classes bruh
+class library {
+    constructor(books) {
+        this.id = id;
+        this.tit = tit;
+    }
+
+    description() {
+        return `${this.tit} by ${this.aut} is a ${this.cat} book.`;
+    }
+    
+}
+
+class Book extends library {
+    #stk = 0;
+    constructor(id = null, tit, aut, cat, isbn = null, stk = 0, rev = null) {
+        super(id, tit, aut, cat);
+        this.aut = aut || "Unknown Author";
+        this.cat = cat || "Uncategorized";
+        this.isbn = isbn || null;
+        this.#stk = stk;
+        this.rev = rev || "noonelikesthisbook.com."; 
+    }
+    get stock() {
+        return this.#stk;
+    }
+    set stock(value) {
+        const stockNum = Number(value);
+        if (!Number.isInteger(value) || value < 0) {
+            console.error("Stock cannot be negative or non-int.");
+            return;
+        }
+        this.#stk = stockNum;
+    }
+    isGut() {
+        return this.#stk > 0;
+    }
+    toJSON() {
+        return { id: this.id, tit: this.tit, aut: this.aut, cat: this.cat, isbn: this.isbn, stk: this.#stk, rev: this.rev };
+    } //pls work pls work pls work pls work pls work pls work pls work pls work  pleeeeeeeeeeeeeease °,^ °, please...
+};
+
+
+
 const library = [
-    {id: 1, tit:"Ingles II", aut:"dude...", cat:"Self-Learning", stk: 4, rev: "Lern stuf from da englich gramar wit text n stuf"},
-    {id: 2, tit:"Joyland", aut:"Stephen King", cat:"Horror", stk: 4, rev: "Look out in the wonderful parks of joyland, where misterious things had happend in the past, and solve a serial killer's mistery."},
-    {id: 3, tit:"Arsene Lupin", aut:"Maurice Leblanc", cat:"Adventure", stk: 3, rev: "Follow the exploits of the famous gentleman thief Arsene Lupin."},
-    {id: 4, tit:"Repeat After Me", aut:"Fernanfloo", cat:"Comedy", stk: 3, rev: "lololololololololololololo"},
-    {id: 5, tit:"The Great Gatsby", aut:"F. Scott Fitzgerald", cat:"Fiction", stk: 5, rev:"have'nt read it"}
+    new Book(1, "Ingles II", "dude...", "Self-Learning", null, 4, "Lern stuf from da englich gramar wit text n stuf"),
+    new Book(2, "Joyland", "Stephen King", "Horror", null, 4, "Look out in the wonderful parks of joyland, where misterious things had happend in the past, and solve a serial killer's mistery."),
+    new Book(3, "Arsene Lupin", "Maurice Leblanc", "Adventure", null, 3, "Follow the exploits of the famous gentleman thief Arsene Lupin."),
+    new Book(4, "Repeat After Me", "Fernanfloo", "Comedy", null, 3, "lololololololololololololo"),
+    new Book(5, "The Great Gatsby", "F. Scott Fitzgerald", "Fiction", null, 5, "have'nt read it")
 ];
 
 
@@ -35,7 +78,7 @@ function showBooks(list){
                 <img src="img/lib${book.id}.jpg" onerror="this.src='img/no-lib.jpg'" class="card-img-top lb-card-img">
                 <div class="card-body">
                     <h5 class="card-title text-truncate d-inline-block">${book.tit || "Untitled"}</h5>
-                    <p class="card-text text-truncate d-inline-block">${book.aut || "title-error"}<br>${book.cat || "category-error"}</p>
+                    <p class="card-text text-truncate d-inline-block">${book.aut || "author-error"}<br>${book.cat || "category-error"}</p>
                     <button type="button" class="btn btn-primary stretched-link" data-bs-toggle="modal" data-bs-target="#exampleModal" id="btn${book.id}" onclick="BookDetails(${book.id})">
                         View book
                     </button>
