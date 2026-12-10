@@ -112,7 +112,7 @@ function BookDetails(bookId) {
     const book = library.find((book) => book.id === bookId);
 
     if (!book) {
-        bookDetail.innerHTML = "<h3 class='text-center'>Book not found</h3>";
+        bookDetail.innerHTML = "<h3 class='text-center'>Book not found, yer wanker.</h3>";
         return;
     }
 
@@ -122,7 +122,7 @@ function BookDetails(bookId) {
                 <img class="lg-modal-img lb-card-img" src="img/lib${book.id}.jpg" onerror="this.src='img/no-lib.jpg'" alt="${book.tit || "Untitled"}">
             </div>
             <div class="col-lg-7">
-                <div class="border-bottom border-warning mb-0">
+                <div class="border-bottom border-warning border-3 mb-0">
                     <h3>${book.tit || "Untitled"}</h3>
                     <p>${book.aut || "Unknown Author"}<br>${book.cat || "Unknown Category"}</p>
                 </div>
