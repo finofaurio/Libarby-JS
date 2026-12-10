@@ -45,6 +45,7 @@
         max-width: 300px;
         overflow: hidden !important;
         aspect-ratio: 3 / 4;
+        background-size: 100vw 100vh;
 }
 
 .lb-modal-btn{
@@ -81,20 +82,6 @@
     border-radius: 0.75rem !important;
     border: 3px solid #111827e3 !important;
     max-width: calc(100vw - 5rem); /* dont touch by any means */
-    button{
-        position: absolute;
-        top: 0.3rem;
-        right: 10px;
-        width: 6rem;
-        height: 2.8rem;
-        border-radius: 0.75rem !important;
-        background-color: #fff !important;
-        border: 1px solid #111827 !important;
-        &:hover{
-            background-color: #fe8e1e !important;
-            color: #fff !important;
-        }
-    }
 }
 .lb-input{
     input{
@@ -102,7 +89,6 @@
         background-color: inherit;
         border: none;
     }
-    width: 83%;
 }
 
 .lb-m-content{

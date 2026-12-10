@@ -4,7 +4,7 @@ console.log("i'm ok????")
 const library = [
     {id: 1, tit:"Ingles II", aut:"dude...", cat:"Self-Learning", stk: 4, rev: "Lern stuf from da englich gramar wit text n stuf"},
     {id: 2, tit:"Joyland", aut:"Stephen King", cat:"Horror", stk: 4, rev: "Look out in the wonderful parks of joyland, where misterious things had happend in the past, and solve a serial killer's mistery."},
-    {id: 3, tit:"", aut:"", cat:"", stk: 3},
+    {id: 3, tit:"Arsene Lupin", aut:"Maurice Leblanc", cat:"Adventure", stk: 3, rev: "Follow the exploits of the famous gentleman thief Arsene Lupin."},
     {id: 4, tit:"Repeat After Me", aut:"Fernanfloo", cat:"Comedy", stk: 3, rev: "lololololololololololololo"},
     {id: 5, tit:"The Great Gatsby", aut:"F. Scott Fitzgerald", cat:"Fiction", stk: 5, rev:"have'nt read it"}
 ];
@@ -34,8 +34,8 @@ function showBooks(list){
             <article class="card lb-card text-center" id="b${book.id}">
                 <img src="img/lib${book.id}.jpg" onerror="this.src='img/no-lib.jpg'" class="card-img-top lb-card-img">
                 <div class="card-body">
-                    <h5 class="card-title">${book.tit || "Untitled"}</h5>
-                    <p class="card-text">${book.aut || "title-error"}<br>${book.cat || "category-error"}</p>
+                    <h5 class="card-title text-truncate d-inline-block">${book.tit || "Untitled"}</h5>
+                    <p class="card-text text-truncate d-inline-block">${book.aut || "title-error"}<br>${book.cat || "category-error"}</p>
                     <button type="button" class="btn btn-primary stretched-link" data-bs-toggle="modal" data-bs-target="#exampleModal" id="btn${book.id}" onclick="BookDetails(${book.id})">
                         View book
                     </button>
@@ -79,8 +79,10 @@ function BookDetails(bookId) {
                 <img class="lg-modal-img lb-card-img" src="img/lib${book.id}.jpg" onerror="this.src='img/no-lib.jpg'" alt="${book.tit || "Untitled"}">
             </div>
             <div class="col-lg-7">
-                <h3>${book.tit || "Untitled"}</h3>
-                <p>${book.aut || "Unknown Author"}<br>${book.cat || "Unknown Category"}</p>
+                <div class="border-bottom border-warning mb-0">
+                    <h3>${book.tit || "Untitled"}</h3>
+                    <p>${book.aut || "Unknown Author"}<br>${book.cat || "Unknown Category"}</p>
+                </div>
                 <div class="book-resume">
                     ${book.rev || "nothing here, get out"}
                 </div>
