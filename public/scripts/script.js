@@ -48,8 +48,8 @@ const library = [
     new Book(1, "Ingles II", "dude...", "Self-Learning", null, 4, "Lern stuf from da englich gramar wit text n stuf"),
     new Book(2, "Joyland", "Stephen King", "Horror", null, 4, "Look out in the wonderful parks of joyland, where misterious things had happend in the past, and solve a serial killer's mistery."),
     new Book(3, "Arsene Lupin", "Maurice Leblanc", "Adventure", null, 3, "Follow the exploits of the famous gentleman thief Arsene Lupin."),
-    new Book(4, "Repeat After Me", "Fernanfloo", "Comedy", null, 3, "lololololololololololololo"),
-    new Book(5, "The Great Gatsby", "F. Scott Fitzgerald", "Fiction", null, 5, "have'nt read it")
+    new Book(4, "Repeat After Me", "Fernanfloo", "Comedy", null, 3, "NO PODEMOS, NO PODEMOS, NO PODEMOS, NO PODEMOS, NO PODEMOS, NO PODEMOS, NO PODEMOS, NO PODEMOS, NO PODEMOS, NO PODEMOS, NO PODEMOS"),
+    new Book(5, "The Great Gatsby", "F. Scott Fitzgerald", "Fiction", null, 5, "have'nt read it... honest")
 ];
 
 
