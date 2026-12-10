@@ -1,19 +1,19 @@
 console.log("i'm ok????")
 //books
 // reminder, create classes bruh
-class library {
-    constructor(books) {
+class libraryCat {
+    constructor(id, tit) {
         this.id = id;
         this.tit = tit;
     }
-
+//im dumb as hell man....
     description() {
         return `${this.tit} by ${this.aut} is a ${this.cat} book.`;
     }
     
 }
 
-class Book extends library {
+class Book extends libraryCat {
     #stk = 0;
     constructor(id = null, tit, aut, cat, isbn = null, stk = 0, rev = null) {
         super(id, tit, aut, cat);
